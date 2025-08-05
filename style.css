@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaeaea;
+}
+
+/* navbar */
+nav {
+    background-color: darkcyan;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 50px;
+    margin: auto;
+    height: 100px;
+}
+nav a {
+    position: relative;
+    top: 15px;
+}
+nav p {
+    text-align: center;
+    float: right;
+    padding-top: 32px;
+    padding-left: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 2rem;
+    padding-right: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #191919;
+    font-weight: bold;
+    transition: 0.3s;
+    position: relative;
+    top: 1px;
+}
+
+nav ul li a:hover {
+    border-bottom: 1px solid blue;
+    color: orangered;
+}
+
+/* navbar end */
+
+/* section */
+section {
+    padding: 50px;
+}
+
+section .logo {
+    text-align: center;
+}
+
+section .logo img {
+    border-radius: 50%;
+}
+section .info {
+    height: 100px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+section .info h1 {
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 50px;
+    padding-top: 25px;
+    padding-bottom: 10px;
+}
+section .info h2 {
+    font-size: 18px;
+    font-weight: 800px;
+    line-height: 30px;
+}
+/* section end */
+
+/* biodata */
+.wrap {
+    background-color: rgba(255, 255, 255, 0.7);
+    width: 800px;
+    color: black;
+    margin: 30px auto;
+    padding: 30px;
+    position: relative;
+    top: 28px;
+}
+main {
+    background-color: darkcyan;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 550px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.main1 {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 32px;
+}
+
+.main hr {
+    position: relative;
+    left: 37.5%;
+}
+/* biodata end */
+
+/* footer */
+footer {
+    background-color: blue;
+    height: 50px;
+    color: white;
+    text-align: center;
+}
+footer .footer1 p {
+    font-weight: 500px;
+    font-size: 20px;
+    position: relative;
+    top: 12px;
+
+}
+footer .footer1 p a {
+    color: white;
+        text-decoration: none;
+}
+/* footer end */
